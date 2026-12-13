@@ -10,3 +10,10 @@
 ## 📚 Nuevas Guías Rápidas 2026 (`2,90€` España & `$49 MXN` México)
 - 🇪🇸 [Canales Faceless Alto RPM en Euros & Prompts Google Veo 3.1 España (Prueba 2,90€)](https://jr-fernando.github.io/viral-ai-tiktok-hub/canales-faceless-alto-rpm-euros-veo-3-espana.html)
 - 🇲🇽 [50 Micro-Servicios con IA por WhatsApp & Canales Sin Rostro México (Prueba $49 MXN)](https://jr-fernando.github.io/viral-ai-tiktok-hub/ganar-dinero-ia-whatsapp-canales-sin-rostro-mexico.html)
+
+---
+
+## 🚀 Novas Ferramentas Grátis & Destaques do Ecossistema (19 Bots • Zero Login)
+- 🍊 **[Gerador Grátis de Roteiro & Prompt 3D de Frutas Falantes / Historinhas Virais](https://jr-fernando.github.io/viral-ai-tiktok-hub/gerador-historinhas-3d-frutas-ia.html)** • Bot: [@AnimaHistoriasTVBot](https://t.me/AnimaHistoriasTVBot?start=gh_cross) *(cenas ilustrativas; consulte opções no bot)*
+- 📡 **[Simulador B2B de Alcance, Break-Even & Copy 4 Linhas (Rede 143+ Comunidades Telegram)](https://jr-fernando.github.io/viral-ai-tiktok-hub/simulador-alcance-rede-divulgacao-telegram.html)** • Bots: [@MegaRedeAnunciosBot](https://t.me/MegaRedeAnunciosBot?start=gh_cross) • [@DivulgaTurboBRBot](https://t.me/DivulgaTurboBRBot?start=gh_cross) • [@PromoBlastAdsBot](https://t.me/PromoBlastAdsBot?start=gh_cross)
+- 🤖 **[Catálogo Completo Filtrável dos 19 Bots Automatizados 24h](https://jr-fernando.github.io/viral-ai-tiktok-hub/bots/)**
